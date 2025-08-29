@@ -1,0 +1,16 @@
+logar no hit
+ir em repositorios
+clicar em new
+botar nome no repositório(aula api dia)
+criar repositorio
+
+
+no terminal;
+
+git init
+git remote add origem 
+git branch main
+git add . 
+git comit 
+git push 
+
